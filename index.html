@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adventure Bula | Discover the Spirit of Bulawayo</title>
+  <meta name="description" content="Adventure Bula helps you discover Bulawayo through curated local experiences, offline maps, and wildlife guides.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="#top" aria-label="Adventure Bula home">
+        <span class="brand-mark"><i class="fa-solid fa-compass"></i></span>
+        <span>Adventure Bula</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true">
+        <span></span>
+      </label>
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#testimonials">Testimonials</a>
+          <a class="btn btn-outline" href="#download">Download</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="section-tag"><i class="fa-solid fa-location-dot"></i> Bulawayo, Zimbabwe</div>
+        <div>
+          <h1>Adventure Bula</h1>
+          <p class="lead">Discover the Spirit of Bulawayo. Your next adventure starts here.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary store-badge" href="#">
+            <i class="fa-brands fa-apple fa-lg"></i>
+            <span><small>Download on the</small>App Store</span>
+          </a>
+          <a class="btn btn-secondary store-badge" href="#">
+            <i class="fa-brands fa-google-play fa-lg"></i>
+            <span><small>Get it on</small>Google Play</span>
+          </a>
+        </div>
+        <p class="hero-meta">Curated local experiences &bull; Offline maps &bull; Wildlife guides</p>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="fa-solid fa-seedling"></i> Why travellers choose us</div>
+          <h2>Why Adventure Bula?</h2>
+          <p>Designed for explorers who want more than a checklist, Adventure Bula connects you to local wisdom, practical tools, and unforgettable moments across Bulawayo and beyond.</p>
+        </div>
+        <div class="features-grid">
+          <article class="card feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-people-group"></i></div>
+            <h3>Authentic Local Guides</h3>
+            <p>Stories from Bulawayo elders and passionate locals who know the city's hidden rhythms, legends, and landmarks.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <h3>Offline Adventure Maps</h3>
+            <p>No signal? No problem. Keep navigating with reliable saved routes, trail markers, and city highlights wherever you roam.</p>
+          </article>
+          <article class="card feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-paw"></i></div>
+            <h3>Wildlife &amp; Culture</h3>
+            <p>From national parks to art galleries, every itinerary balances the wild beauty of Zimbabwe with the creativity of Bulawayo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container preview-grid">
+        <div class="preview-copy">
+          <div class="section-tag"><i class="fa-solid fa-mobile-screen-button"></i> App preview</div>
+          <h2>Your pocket guide to Bulawayo</h2>
+          <p>Adventure Bula makes every day trip feel intentional, whether you're chasing rock art in Matobo or finding your way to a tucked-away mural in the city.</p>
+          <ul>
+            <li><i class="fa-solid fa-circle-check"></i><span>Curated itineraries</span></li>
+            <li><i class="fa-solid fa-circle-check"></i><span>Real-time wildlife alerts</span></li>
+            <li><i class="fa-solid fa-circle-check"></i><span>Local language essentials</span></li>
+          </ul>
+        </div>
+        <div class="phone-shell" aria-label="Adventure Bula app preview">
+          <div class="phone-screen">
+            <img src="adventure-bula-prototype.png" alt="Adventure Bula prototype screen preview" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="destinations">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="fa-solid fa-binoculars"></i> Signature destinations</div>
+          <h2>Places you'll explore with Adventure Bula</h2>
+          <p>Scroll through a handpicked mix of nature, heritage, wildlife, and local culture, each one ready to become part of your next story.</p>
+        </div>
+        <div class="destinations-grid">
+          <article class="card destination-card">
+            <img src="matobo-national-park.jpeg" alt="Matobo National Park landscape" loading="lazy">
+            <div class="destination-content">
+              <h3>Matobo National Park</h3>
+              <p>Rhino tracking &amp; ancient rock art among dramatic balancing boulders and sacred hills.</p>
+              <a
+                class="explore-link"
+                href="#"
+                data-destination="Matobo National Park"
+                data-image="matobo-national-park.jpeg"
+                data-alt="Matobo National Park landscape"
+                data-summary="Matobo is one of Zimbabwe's most iconic landscapes, known for balancing granite hills, sacred heritage sites, and unforgettable wildlife encounters."
+                data-includes="Guided rhino tracking|Ancient rock art viewpoints|Sacred hill storytelling|Sunrise and sunset photo stops"
+              >Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card destination-card">
+            <img src="khami-ruins.jpeg" alt="Khami Ruins National Monument" loading="lazy">
+            <div class="destination-content">
+              <h3>Khami Ruins</h3>
+              <p>UNESCO heritage walk through stone terraces, royal history, and a powerful sense of place.</p>
+              <a
+                class="explore-link"
+                href="#"
+                data-destination="Khami Ruins"
+                data-image="khami-ruins.jpeg"
+                data-alt="Khami Ruins National Monument"
+                data-summary="Khami Ruins offers a powerful journey through layered stone terraces, royal history, and the architectural legacy of a UNESCO World Heritage site."
+                data-includes="UNESCO heritage walk|Terraced stone architecture|Local historical context|Quiet photo moments around the ruins"
+              >Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card destination-card">
+            <img src="bulawayo-city-art-tour.jpeg" alt="Bulawayo city skyline for city art tour" loading="lazy">
+            <div class="destination-content">
+              <h3>Bulawayo City Art Tour</h3>
+              <p>Local galleries, heritage buildings, and vibrant street murals shaping the city's creative pulse.</p>
+              <a
+                class="explore-link"
+                href="#"
+                data-destination="Bulawayo City Art Tour"
+                data-image="bulawayo-city-art-tour.jpeg"
+                data-alt="Bulawayo city skyline for city art tour"
+                data-summary="This city experience blends murals, galleries, architecture, and local stories into a creative walk through the heart of Bulawayo."
+                data-includes="Street mural highlights|Curated gallery stops|Heritage architecture moments|Local food and culture suggestions"
+              >Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card destination-card">
+            <img src="hwange-safari.jpeg" alt="Guided walking safari experience in Hwange" loading="lazy">
+            <div class="destination-content">
+              <h3>Hwange Safari</h3>
+              <p>Elephants at dusk, wide-open skies, and unforgettable game drives in Zimbabwe's iconic wilderness.</p>
+              <a
+                class="explore-link"
+                href="#"
+                data-destination="Hwange Safari"
+                data-image="hwange-safari.jpeg"
+                data-alt="Guided walking safari experience in Hwange"
+                data-summary="Hwange brings you close to Zimbabwe's wild rhythm with guided safari moments, open savannah views, and remarkable sightings at golden hour."
+                data-includes="Guided safari experience|Wildlife spotting sessions|Golden hour game-viewing|Expert local ranger insight"
+              >Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card destination-card">
+            <img src="tshabalala-game-sanctuary.jpeg" alt="Giraffes at Tshabalala Game Sanctuary" loading="lazy">
+            <div class="destination-content">
+              <h3>Tshabalala Game Sanctuary</h3>
+              <p>Hiking, birdwatching, and gentle wildlife encounters just a short escape from the city.</p>
+              <a
+                class="explore-link"
+                href="#"
+                data-destination="Tshabalala Game Sanctuary"
+                data-image="tshabalala-game-sanctuary.jpeg"
+                data-alt="Giraffes at Tshabalala Game Sanctuary"
+                data-summary="Tshabalala is a gentle escape near the city where you can enjoy birdlife, easy walking trails, and close-up wildlife in a peaceful natural setting."
+                data-includes="Scenic walking routes|Birdwatching spots|Gentle wildlife encounters|Relaxed nature photography stops"
+              >Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card destination-card">
+            <img src="amakhosi-cultural-village.jpeg" alt="Amakhosi Cultural Village scene" loading="lazy">
+            <div class="destination-content">
+              <h3>Amakhosi Cultural Village</h3>
+              <p>Traditional dance, cuisine, and warm storytelling that bring Zimbabwean heritage to life.</p>
+              <a
+                class="explore-link"
+                href="#"
+                data-destination="Amakhosi Cultural Village"
+                data-image="amakhosi-cultural-village.jpeg"
+                data-alt="Amakhosi Cultural Village scene"
+                data-summary="Amakhosi Cultural Village invites travellers into a vibrant world of Zimbabwean tradition through dance, craft, storytelling, and warm hospitality."
+                data-includes="Traditional cultural setting|Cuisine and craft inspiration|Storytelling atmosphere|Authentic village-style experience"
+              >Explore <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="fa-solid fa-heart"></i> Real traveller stories</div>
+          <h2>Travellers who found adventure</h2>
+          <p>Adventure Bula is built to make exploration feel more personal, more local, and much easier once you're on the ground.</p>
+        </div>
+        <div class="testimonials-grid">
+          <article class="card testimonial-card">
+            <div class="quote-mark">&ldquo;</div>
+            <p>The offline maps saved us in Matobo, and the local stories gave every stop so much more meaning.</p>
+            <div class="stars" aria-label="4.9 out of 5 stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <strong>Nomsa Moyo</strong>
+            <p>Rated 4.9/5</p>
+          </article>
+          <article class="card testimonial-card">
+            <div class="quote-mark">&ldquo;</div>
+            <p>It felt like having a thoughtful friend in my pocket, guiding me from city art spots to the safari route.</p>
+            <div class="stars" aria-label="4.9 out of 5 stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <strong>Liam Dube</strong>
+            <p>Rated 4.9/5</p>
+          </article>
+          <article class="card testimonial-card">
+            <div class="quote-mark">&ldquo;</div>
+            <p>The curated itineraries helped us discover places we would have completely missed on our own.</p>
+            <div class="stars" aria-label="4.9 out of 5 stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <strong>Tariro Chikore</strong>
+            <p>Rated 4.9/5</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="fa-solid fa-route"></i> Simple from the start</div>
+          <h2>Start your journey in three steps</h2>
+          <p>Built to be easy on first use, whether you're planning ahead at home or choosing an adventure while already in Bulawayo.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="card step-card">
+            <div class="step-number">1</div>
+            <h3>Download the app</h3>
+            <p>Get Adventure Bula from your preferred app store and set up your explorer profile in minutes.</p>
+          </article>
+          <article class="card step-card">
+            <div class="step-number">2</div>
+            <h3>Choose your adventure</h3>
+            <p>Pick from wildlife experiences, culture trails, day trips, and city walks tailored to your pace.</p>
+          </article>
+          <article class="card step-card">
+            <div class="step-number">3</div>
+            <h3>Explore offline</h3>
+            <p>Save maps, alerts, and guides ahead of time so you can stay immersed even without mobile signal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="download">
+      <div class="container cta-grid">
+        <div>
+          <div class="section-tag" style="background: rgba(253, 248, 240, 0.15); color: var(--text-light);"><i class="fa-solid fa-download"></i> Download Adventure Bula</div>
+          <h2>Ready to discover Bulawayo like never before?</h2>
+          <p>Join thousands of explorers using Adventure Bula.</p>
+          <div class="cta-actions">
+            <a class="btn btn-light store-badge" href="#">
+              <i class="fa-brands fa-apple fa-lg"></i>
+              <span><small>Download on the</small>App Store</span>
+            </a>
+            <a class="btn btn-secondary store-badge" href="#">
+              <i class="fa-brands fa-google-play fa-lg"></i>
+              <span><small>Get it on</small>Google Play</span>
+            </a>
+          </div>
+        </div>
+        <aside class="qr-card">
+          <img src="https://placehold.co/240x240/FFFFFF/8B5A2B?text=QR+Code" alt="QR code placeholder" loading="lazy">
+          <p>Scan to start planning your next adventure on mobile.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div class="destination-modal" id="destination-modal" aria-hidden="true">
+    <div class="destination-modal__backdrop" data-close-modal></div>
+    <div class="destination-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="destination-modal-title">
+      <button class="destination-modal__close" type="button" aria-label="Close destination details" data-close-modal>
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="destination-modal__media">
+        <img id="destination-modal-image" src="" alt="">
+      </div>
+      <div class="destination-modal__content">
+        <div class="destination-modal__eyebrow">Destination details</div>
+        <h3 id="destination-modal-title"></h3>
+        <p id="destination-modal-summary"></p>
+        <div class="destination-modal__panel">
+          <h4>What's included</h4>
+          <ul id="destination-modal-includes"></ul>
+        </div>
+        <button class="btn btn-primary destination-modal__action" type="button" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <span class="brand-mark"><i class="fa-solid fa-compass"></i></span>
+            <span>Adventure Bula</span>
+          </a>
+          <p>Adventure Bula helps travellers experience Bulawayo with local insight, offline confidence, and a deeper connection to Zimbabwe.</p>
+        </div>
+        <div>
+          <div class="footer-title">App Links</div>
+          <div class="footer-links">
+            <a href="#">App Store</a>
+            <a href="#">Google Play</a>
+            <a href="#download">Download QR</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-title">About &amp; Contact</div>
+          <div class="footer-links">
+            <a href="#">About Adventure Bula</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Partner With Us</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-title">Privacy</div>
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Settings</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-title">Social</div>
+          <div class="social-links">
+            <a href="https://wa.me/263778777698" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/cecilia-ndlovu" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Adventure Bula. All rights reserved.</span>
+        <span>Made with &hearts; in Bulawayo, Zimbabwe</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
